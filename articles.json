@@ -42,7 +42,11 @@
     "pdf": "https://www.sciopen.com/article_pdf/10.1007/s42064-026-0317-5.pdf",
     "publisher": "清华大学出版社",
     "issn": "2522-008X",
-    "research_area": [],
+    "research_area": [
+      "Mission Analysis and Constellation Design",
+      "Orbital Dynamics and Trajectory Optimization",
+      "Advanced Concepts and Space Intelligence"
+    ],
     "online_date": "2026-10-10T13:55:44.000+08:00"
   },
   {
@@ -89,7 +93,11 @@
     "pdf": "https://www.sciopen.com/article_pdf/10.1007/s42064-026-0316-6.pdf",
     "publisher": "清华大学出版社",
     "issn": "2522-008X",
-    "research_area": [],
+    "research_area": [
+      "Orbital Dynamics and Trajectory Optimization",
+      "Guidance, Navigation, and Control",
+      "Advanced Concepts and Space Intelligence"
+    ],
     "online_date": "2026-10-10T13:55:38.000+08:00"
   },
   {
@@ -136,7 +144,11 @@
     "pdf": "https://www.sciopen.com/article_pdf/10.1007/s42064-026-0313-9.pdf",
     "publisher": "清华大学出版社",
     "issn": "2522-008X",
-    "research_area": [],
+    "research_area": [
+      "Orbital Dynamics and Trajectory Optimization",
+      "Guidance, Navigation, and Control",
+      "Advanced Concepts and Space Intelligence"
+    ],
     "online_date": "2026-10-10T13:55:42.000+08:00"
   },
   {
@@ -172,7 +184,10 @@
     "pdf": "https://www.sciopen.com/article_pdf/10.1007/s42064-026-0312-x.pdf",
     "publisher": "清华大学出版社",
     "issn": "2522-008X",
-    "research_area": [],
+    "research_area": [
+      "Orbital Dynamics and Trajectory Optimization",
+      "Advanced Concepts and Space Intelligence"
+    ],
     "online_date": "2026-10-10T13:55:53.000+08:00"
   },
   {
@@ -210,7 +225,10 @@
     "pdf": "https://www.sciopen.com/article_pdf/10.1007/s42064-026-0310-z.pdf",
     "publisher": "清华大学出版社",
     "issn": "2522-008X",
-    "research_area": [],
+    "research_area": [
+      "Space Systems and Engineering",
+      "Orbital Dynamics and Trajectory Optimization"
+    ],
     "online_date": "2026-10-10T13:55:48.000+08:00"
   },
   {
@@ -252,7 +270,11 @@
     "pdf": "https://www.sciopen.com/article_pdf/10.1007/s42064-026-0309-5.pdf",
     "publisher": "清华大学出版社",
     "issn": "2522-008X",
-    "research_area": [],
+    "research_area": [
+      "Guidance, Navigation, and Control",
+      "Mission Analysis and Constellation Design",
+      "Orbital Dynamics and Trajectory Optimization"
+    ],
     "online_date": "2026-10-10T13:55:51.000+08:00"
   },
   {
@@ -295,7 +317,11 @@
     "pdf": "https://www.sciopen.com/article_pdf/10.1007/s42064-026-0307-7.pdf",
     "publisher": "清华大学出版社",
     "issn": "2522-008X",
-    "research_area": [],
+    "research_area": [
+      "Orbital Dynamics and Trajectory Optimization",
+      "Guidance, Navigation, and Control",
+      "Advanced Concepts and Space Intelligence"
+    ],
     "online_date": "2026-10-10T13:55:34.000+08:00"
   },
   {
@@ -337,7 +363,11 @@
     "pdf": "https://www.sciopen.com/article_pdf/10.1007/s42064-026-0306-8.pdf",
     "publisher": "清华大学出版社",
     "issn": "2522-008X",
-    "research_area": [],
+    "research_area": [
+      "Space Systems and Engineering",
+      "Attitude Determination and Space Manipulation",
+      "Advanced Concepts and Space Intelligence"
+    ],
     "online_date": "2026-10-10T13:55:31.000+08:00"
   },
   {
@@ -390,7 +420,11 @@
     "pdf": "https://www.sciopen.com/article_pdf/10.1007/s42064-026-0305-9.pdf",
     "publisher": "清华大学出版社",
     "issn": "2522-008X",
-    "research_area": [],
+    "research_area": [
+      "Guidance, Navigation, and Control",
+      "Advanced Concepts and Space Intelligence",
+      "Mission Analysis and Constellation Design"
+    ],
     "online_date": "2026-10-10T13:55:36.000+08:00"
   },
   {
@@ -437,7 +471,11 @@
     "pdf": "https://www.sciopen.com/article_pdf/10.1007/s42064-026-0304-x.pdf",
     "publisher": "清华大学出版社",
     "issn": "2522-008X",
-    "research_area": [],
+    "research_area": [
+      "Space Systems and Engineering",
+      "Orbital Dynamics and Trajectory Optimization",
+      "Guidance, Navigation, and Control"
+    ],
     "online_date": "2026-10-10T13:55:46.000+08:00"
   },
   {
@@ -480,7 +518,11 @@
     "pdf": "https://www.sciopen.com/article_pdf/10.1007/s42064-026-0320-x.pdf",
     "publisher": "清华大学出版社",
     "issn": "2522-008X",
-    "research_area": [],
+    "research_area": [
+      "Advanced Concepts and Space Intelligence",
+      "Orbital Dynamics and Trajectory Optimization",
+      "Mission Analysis and Constellation Design"
+    ],
     "online_date": "2026-10-10T13:55:40.000+08:00"
   },
   {
